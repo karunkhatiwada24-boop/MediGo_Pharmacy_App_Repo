@@ -46,3 +46,22 @@ app/src/main/java/com/example/medigo_project/
 2. Open the project in **Android Studio**.
 3. Let Gradle sync all dependencies (`./gradlew build`).
 4. Run the `app` configuration on an Android emulator or physical device (API 31+).
+
+## Documentation
+
+| Guide | Description |
+| --- | --- |
+| [Architecture](docs/ARCHITECTURE.md) | MVVM layers and reactive `StateFlow` data flow |
+| [Data Models](docs/DATA_MODELS.md) | `Medicine`, `Category`, `CartItem`, `User`, and `Order` schemas |
+| [Repositories](docs/REPOSITORIES.md) | Repository layer and offline fallback behavior |
+| [ViewModels](docs/VIEWMODELS.md) | Exposed UI state and actions |
+| [Navigation](docs/NAVIGATION.md) | `Routes`, `NavGraph`, and `BottomNavigationBar` |
+| [Screens](docs/SCREENS.md) | Feature screens across auth, home, cart, orders, and profile |
+| [Theme](docs/THEME.md) | Material 3 light/dark palette and `MediGoTheme` |
+| [Firebase Setup](docs/FIREBASE_SETUP.md) | Firebase Auth & Cloud Firestore setup |
+| [Developer Setup](docs/SETUP.md) | SDK versions and Gradle build commands |
+| [Sample Catalog](docs/SAMPLE_CATALOG.md) | Bundled sample categories and medicines |
+| [Testing Checklist](docs/TESTING_CHECKLIST.md) | Manual QA checklist for core flows |
+| [Roadmap](docs/ROADMAP.md) | Planned enhancements |
+| [Contributing](CONTRIBUTING.md) | Branching, commit conventions, and PR checklist |
+| [Changelog](CHANGELOG.md) | Release notes |
