@@ -2,6 +2,8 @@
 
 All repositories live under `com.example.medigo_project.data.repository` and expose reactive `StateFlow` properties.
 
+Detailed guides: [AuthRepository](repositories/AUTH_REPOSITORY.md) · [ProductRepository](repositories/PRODUCT_REPOSITORY.md) · [CartRepository](repositories/CART_REPOSITORY.md) · [OrderRepository](repositories/ORDER_REPOSITORY.md)
+
 ## `AuthRepository`
 - Exposes `currentUser: StateFlow<User?>`.
 - Uses `FirebaseAuth` and `FirebaseFirestore` (`users` collection) when initialized, with `runCatching` guards and a mock offline user fallback (`mock_user_123`) when Firebase is unavailable.
