@@ -43,7 +43,7 @@ fun CheckoutScreen(
     var selectedPaymentMethod by remember { mutableStateOf("Cash on Delivery") }
 
     val subtotal = cartItems.sumOf { it.totalPrice }
-    val deliveryFee = 2.99
+    val deliveryFee = 50.0
     val totalAmount = subtotal + deliveryFee
 
     val paymentOptions = listOf("Cash on Delivery", "Credit / Debit Card", "Mobile Wallet (eSewa/Khalti)")
@@ -75,7 +75,7 @@ fun CheckoutScreen(
                     ) {
                         Text(text = "Total Payable", fontWeight = FontWeight.Bold, fontSize = 18.sp)
                         Text(
-                            text = "$${String.format(Locale.US, "%.2f", totalAmount)}",
+                            text = "Rs. ${String.format(Locale.US, "%.2f", totalAmount)}",
                             fontWeight = FontWeight.Bold,
                             fontSize = 18.sp,
                             color = PrimaryTeal
@@ -203,7 +203,7 @@ fun CheckoutScreen(
                         maxLines = 1
                     )
                     Text(
-                        text = "$${String.format(Locale.US, "%.2f", item.totalPrice)}",
+                        text = "Rs. ${String.format(Locale.US, "%.2f", item.totalPrice)}",
                         fontWeight = FontWeight.SemiBold
                     )
                 }

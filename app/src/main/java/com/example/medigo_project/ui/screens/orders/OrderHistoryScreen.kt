@@ -157,7 +157,7 @@ fun OrderCard(order: Order) {
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
                     Text(text = "${item.quantity}x ${item.medicine.name}", fontSize = 14.sp)
-                    Text(text = "$${String.format(Locale.US, "%.2f", item.totalPrice)}", fontSize = 14.sp)
+                    Text(text = "Rs. ${String.format(Locale.US, "%.2f", item.totalPrice)}", fontSize = 14.sp)
                 }
             }
 
@@ -171,7 +171,7 @@ fun OrderCard(order: Order) {
             ) {
                 Text(text = "Total Amount", fontWeight = FontWeight.Bold)
                 Text(
-                    text = "$${String.format(Locale.US, "%.2f", order.totalAmount)}",
+                    text = "Rs. ${String.format(Locale.US, "%.2f", order.totalAmount)}",
                     fontWeight = FontWeight.Bold,
                     color = PrimaryTeal,
                     fontSize = 16.sp

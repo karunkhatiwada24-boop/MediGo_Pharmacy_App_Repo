@@ -126,14 +126,14 @@ fun MedicineCard(
                 Column {
                     val priceToDisplay = medicine.discountPrice ?: medicine.price
                     Text(
-                        text = "$${String.format("%.2f", priceToDisplay)}",
+                        text = "Rs. ${String.format(Locale.US, "%.2f", priceToDisplay)}",
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
                         color = PrimaryTeal
                     )
                     if (medicine.discountPrice != null) {
                         Text(
-                            text = "$${String.format("%.2f", medicine.price)}",
+                            text = "Rs. ${String.format(Locale.US, "%.2f", medicine.price)}",
                             style = MaterialTheme.typography.bodySmall.copy(
                                 textDecoration = TextDecoration.LineThrough
                             ),

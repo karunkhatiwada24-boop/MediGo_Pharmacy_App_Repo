@@ -35,7 +35,7 @@ fun CartScreen(
 ) {
     val cartItems by cartViewModel.cartItems.collectAsState()
     val subtotal = cartItems.sumOf { it.totalPrice }
-    val deliveryFee = if (cartItems.isNotEmpty()) 2.99 else 0.0
+    val deliveryFee = if (cartItems.isNotEmpty()) 50.0 else 0.0
     val totalAmount = subtotal + deliveryFee
 
     Scaffold(
@@ -61,7 +61,7 @@ fun CartScreen(
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
                             Text(text = "Subtotal", color = MaterialTheme.colorScheme.onSurfaceVariant)
-                            Text(text = "$${String.format(Locale.US, "%.2f", subtotal)}", fontWeight = FontWeight.SemiBold)
+                            Text(text = "Rs. ${String.format(Locale.US, "%.2f", subtotal)}", fontWeight = FontWeight.SemiBold)
                         }
                         Spacer(modifier = Modifier.height(4.dp))
                         Row(
@@ -69,7 +69,7 @@ fun CartScreen(
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
                             Text(text = "Delivery Fee", color = MaterialTheme.colorScheme.onSurfaceVariant)
-                            Text(text = "$${String.format(Locale.US, "%.2f", deliveryFee)}", fontWeight = FontWeight.SemiBold)
+                            Text(text = "Rs. ${String.format(Locale.US, "%.2f", deliveryFee)}", fontWeight = FontWeight.SemiBold)
                         }
                         Spacer(modifier = Modifier.height(8.dp))
                         HorizontalDivider()
@@ -80,7 +80,7 @@ fun CartScreen(
                         ) {
                             Text(text = "Total Amount", fontWeight = FontWeight.Bold, fontSize = 18.sp)
                             Text(
-                                text = "$${String.format(Locale.US, "%.2f", totalAmount)}",
+                                text = "Rs. ${String.format(Locale.US, "%.2f", totalAmount)}",
                                 fontWeight = FontWeight.Bold,
                                 fontSize = 18.sp,
                                 color = PrimaryTeal
@@ -201,13 +201,13 @@ fun CartItemRow(
                     maxLines = 1
                 )
                 Text(
-                    text = "$${String.format(Locale.US, "%.2f", cartItem.medicine.discountPrice ?: cartItem.medicine.price)} each",
+                    text = "Rs. ${String.format(Locale.US, "%.2f", cartItem.medicine.discountPrice ?: cartItem.medicine.price)} each",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
-                    text = "$${String.format(Locale.US, "%.2f", cartItem.totalPrice)}",
+                    text = "Rs. ${String.format(Locale.US, "%.2f", cartItem.totalPrice)}",
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.Bold,
                     color = PrimaryTeal

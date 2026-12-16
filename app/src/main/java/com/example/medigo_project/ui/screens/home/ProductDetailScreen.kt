@@ -72,7 +72,7 @@ fun ProductDetailScreen(
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         Text(
-                            text = "$${String.format(Locale.US, "%.2f", totalPrice)}",
+                            text = "Rs. ${String.format(Locale.US, "%.2f", totalPrice)}",
                             style = MaterialTheme.typography.headlineSmall,
                             fontWeight = FontWeight.Bold,
                             color = PrimaryTeal
